@@ -1,0 +1,216 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+
+#nav{
+    width: 100%;
+    padding: 15px 40px;
+    gap: 20px;
+    justify-content: space-between;
+    display: flex;
+    background-color: #F9F5F2;
+    align-items: center;
+}
+.logo{
+    display: flex;
+    gap: 10px;
+}
+
+.text {
+    font-size: 36px;
+    color: #5a3d2b;
+    font-family: 'Pacifico', cursive;
+  }
+.icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #ffb347, #ffcc33); 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+.icon  i {
+    font-weight: 900;
+    color: white;
+    font-size: 24px;
+}
+.nav-text{
+    display: flex;
+    align-items: center;
+    font-size: 17px;
+    gap: 60px;
+}
+.searchArea{
+    display: flex;
+    width: 100%;
+    max-width: 500px;
+    height: 50px;
+    border-radius: 50px;
+    border: none;
+    overflow: hidden;
+    /* background-color: #5a3d2b; */
+    position: relative;
+    
+}
+.searchInput{
+    border: none;
+    width: 100%;
+    height: 100%;
+    font-size: 20px;
+    padding:  10px 25px;
+}
+.searchBtn{
+    position: absolute;
+    right: 0;
+    border: none;
+    width: 30%;
+    height: 100%;
+    border-radius: 50px;
+    background: linear-gradient( to right, #FAC088, #F7A184); 
+    font-size: 17px;
+    color: #F9F5F2;
+    /* gap: 3px; */
+}
+.mainArea{
+    width: 100%;
+    /* height: 90.9vh; */
+    display: flex;
+}
+.addItemArea{
+    height: 100%;
+    width: 40%;
+    background-color: #ffffff;
+    padding: 20px 0;
+    overflow-y: scroll;
+} 
+.itemCard{
+    display: flex;
+    padding: 15px 20px;
+    justify-content: flex-start;
+    gap: 15px;
+}
+.itemCard .image{
+    width: 75px;
+    height: 75px;
+    overflow: hidden;
+    border-radius: 50%;
+}
+.itemCard .image img{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 75px;
+    height: 75px;
+
+}
+.itemText{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    /* background-color: #F7A184; */
+}
+.detailItemArea{
+    height: 100%;
+    width: 60%;
+    /* background-color: #ee6701; */
+}
+.detailItemAreaImg{
+    width: 100%;
+    height: 50vh;
+}
+.detailItemArea  img{
+    width: 100%;
+    height: 100%;
+}
+.timeArea{
+    display: flex;
+    gap: 30px ;
+    width: 100%;
+    height: 70px;
+    background-color: #F9F5F2;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 10px 40px;
+}
+.minutes , .servings{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.recipe{
+    display: flex;
+    flex-direction: column;
+    background-color: #F3EFEE;
+    align-items: center;
+    padding-top: 40px;
+    
+}
+.recipe h1{
+    color:#FAC088 ;
+}
+.recipeList{
+    min-height: 190px;
+
+    padding-top: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    list-style:none;
+    
+    justify-content: space-around;
+}
+.recipeList li{
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    width: 100%;
+  padding: 10px;
+  word-break: break-word;
+}
+.recipeList li i {
+    padding-right: 10px;
+       color: #F7A184;
+}
+@media ( max-width:1125px) {
+    .nav-text{
+        display: none;
+    }
+}
+@media ( max-width:446px) {
+    .mainArea{
+    flex-direction: column;
+    background-color: #5a3d2b;
+    width: 100%;
+}
+.addItemArea{
+    height: auto;
+    width: 100%;
+} 
+.detailItemArea{
+    height: auto;
+    width: 100%;
+    /* background-color: #ee6701; */
+}
+#nav{
+    flex-direction: column;
+    align-items: start;
+    padding: 15px 20px;
+    gap: 15px;
+}
+.searchArea {
+     width: 350px;
+} 
+.searchBtn {
+     width: 120px;
+} 
+}
+@media (max-width: 400px) {
+.searchArea {
+        width: 100%;
+    }
+}
